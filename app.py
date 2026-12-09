@@ -10,7 +10,7 @@ st.title("🏥 Onha Style - Cabinet de Maman")
 st.write("Pointe-Noire | Mardi - Jeudi - Vendredi")
 
 try:
-    st.image("couverture.jpg", use_container_width=True, caption="Bienvenue au Cabinet de Mamou")
+    st.image("1000058076.jpg", use_container_width=True, caption="Bienvenue au Cabinet de Mamou")
 except:
     st.info("📸 Pour ta photo de couverture : mets une photo nommée couverture.jpg dans le dossier appli_maman")
 
