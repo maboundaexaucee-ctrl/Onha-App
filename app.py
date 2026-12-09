@@ -30,7 +30,7 @@ with col2:
     st.write("- 1 vidéo + 1 suivi WhatsApp pendant 1 mois")
 
 code = st.text_input("Entre ton code d'accès secret")
-CODES_2000 = ["MAMOU2000", "CLIENT2000", "JERED2026"]
+CODES_2000 = ["MAMOU2000", "CLIENT2000", "JERED2026", "AWA-2026"]
 CODES_5000 = ["MAMOU5000", "CLIENT5000", "JERED2026"]
 
 acces = None
